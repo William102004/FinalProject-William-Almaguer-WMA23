@@ -23,17 +23,6 @@ proc stdize data=NFLstats out=NFLz method=std oprefix=raw_;
     var log_pop rel_payroll draft_capital_3yr prior_win_pct;
 run;
 
-/*Run Regression Model*/
-proc reg data=NFLz;
-	model win_loss_perc = log_pop draft_capital_3yr rel_payroll prior_win_pct/VIF CLB;
-run;
-
-/*Initial model vs Market Size*/
-proc surveyreg data=NFLz;
-    cluster franchise;
-    model win_loss_perc = log_pop / solution clparm;
-run;
-
 /*final model*/
 proc surveyreg data=NFLz;
     cluster franchise;

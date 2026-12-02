@@ -1,0 +1,2142 @@
+<!DOCTYPE html>
+<html class="ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8"/>
+<meta content="SAS 9.4" name="generator"/>
+<title>Results: RegressionForFinalProjectNFL.sas</title>
+<style>
+/*<![CDATA[*/
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c section > table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c section > pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c div > table,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c div > pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c article > table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c article > pre,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j section > table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j section > pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j div > table,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j div > pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j article > table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j article > pre,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c p.note, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c p.warning, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c p.error, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c p.fatal,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j p.note, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j p.warning, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j p.error, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j p.fatal,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.c > table.layoutcontainer, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body.j > table.layoutcontainer { margin-left: auto; margin-right: auto }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.l table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.l pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.l p.note,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.l p.warning, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.l p.error, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.l p.fatal { margin-left: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.c table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.c pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.c p.note,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.c p.warning, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.c p.error, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.c p.fatal { margin-left: auto; margin-right: auto }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r p.note,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r table, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r pre, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r p.note,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r p.warning, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r p.error, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion.r p.fatal { margin-right: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 article, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 aside, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 details, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 figcaption, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 figure, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 footer, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 header, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 hgroup, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 nav, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 section { display: block }
+html.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 { font-size: 100% }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body { margin: 1em; font-size: 13px; line-height: 1.231 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 sup { position: relative; vertical-align: baseline; bottom: 0.25em; font-size: 0.8em }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 sub { position: relative; vertical-align: baseline; top: 0.25em; font-size: 0.8em }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 ul, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 ol { margin: 1em 0; padding: 0 0 0 40px }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 dd { margin: 0 0 0 40px }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 nav ul, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 nav ol { list-style: none; list-style-image: none; margin: 0; padding: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 img { border: 0; vertical-align: middle }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 svg:not(:root) { overflow: hidden }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 figure { margin: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 table { border-collapse: collapse; border-spacing: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutcontainer { border-collapse: separate; border-spacing: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 p { margin-top: 0; text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 h1.heading1 { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 h2.heading2 { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 h3.heading3 { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 h4.heading4 { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 h5.heading5 { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 h6.heading6 { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 span { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 table { margin-bottom: 1em }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 td, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 th { text-align: left; padding: 3px 6px; vertical-align: top }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 td[class$="fixed"], .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 th[class$="fixed"] { white-space: pre }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 section, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 article { padding-top: 1px; padding-bottom: 8px }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 hr.pagebreak { height: 0px; border: 0; border-bottom: 1px solid #c0c0c0; margin: 1em 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .stacked-value { text-align: left; display: block }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .stacked-cell > .stacked-value, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 td.data > td.data, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 th.data > td.data, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 th.data > th.data, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 td.data > th.data, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 th.header > th.header { border: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .stacked-cell > div.data { border-width: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer { white-space: nowrap; margin-bottom: 1em }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > p { margin: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > p > span { display: inline-block; width: 100%; white-space: normal }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch { display: table }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .toc { display: none }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .proc_note_group, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .proc_title_group { margin-bottom: 1em }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 p.proctitle { margin: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 p.note, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 p.warning, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 p.error, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 p.fatal { display: table }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .notebanner, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .warnbanner, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .errorbanner, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .fatalbanner,
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .notecontent, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .warncontent, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .errorcontent, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .fatalcontent { display: table-cell; padding: 0.5em }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .notebanner, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .warnbanner, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .errorbanner, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .fatalbanner { padding-right: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body > div > ol li { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .beforecaption > h4 { margin-top: 0; margin-bottom: 0 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .c { text-align: center }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .r { text-align: right }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .l { text-align: left }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .j { text-align: justify }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .d { text-align: right }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .b { vertical-align: bottom }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .m { vertical-align: middle }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .t { vertical-align: top }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .accessiblecaption {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 a:active { color: #800080 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .aftercaption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    padding-top: 4pt;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch { border: hidden; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .batch {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: 'SAS Monospace', 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    padding: 7px;
+    }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .beforecaption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .body {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bodydate {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: right;
+    vertical-align: top;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bycontentfolder {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .byline {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > colgroup > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > colgroup, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > * > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer > tfoot { border: none; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .bylinecontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .caption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .cell, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .container {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contentfolder, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contentitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contentproclabel, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contentprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contents {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: decimal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contentsdate {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .contenttitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .continued {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .data, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .dataemphasis {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .dataemphasisfixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .dataempty {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .datafixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .datastrong {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .datastrongfixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .date {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .document {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .errorbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .errorcontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .errorcontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .extendedpage {
+    background-color: #fafbfe;
+    border-style: solid;
+    border-width: 1pt;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+    text-align: center;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .fatalbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .fatalcontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .fatalcontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .folderaction {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footer {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footeremphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footeremphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footerempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footerfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footerstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .footerstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .frame {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .graph > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .graph > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .graph > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .graph > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .graph { border: hidden; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .graph {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .header {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headeremphasis {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headeremphasisfixed {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headerempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headerfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headersandfooters {
+    background-color: #edf2f9;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headerstrong {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .headerstrongfixed {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .heading1, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .heading2, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .heading3, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .heading4, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .heading5, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .heading6 { font-family: Arial, Helvetica, sans-serif }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .index {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .indexaction, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .indexitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .indexprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .indextitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutcontainer, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .layoutregion {
+    border-width: 0;
+    border-spacing: 30px;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .linecontent {
+    background-color: #fafbfe;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 a:link { color: #0000ff }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: disc;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list10 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list2 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: circle;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list3, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list4, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list5, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list6, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list7, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list8, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .list9 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: disc;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem10 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem2 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: circle;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem3, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem4, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem5, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem6, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem7, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem8, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .listitem9 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .note {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .notebanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .notecontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .notecontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .output > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .output > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .output > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .output > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .output { border: hidden; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .output {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pageno {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    text-align: right;
+    vertical-align: top;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pages {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: decimal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pagesdate {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pagesitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pagesproclabel, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pagesprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .pagestitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .paragraph {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > colgroup > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > colgroup, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > * > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip > tfoot { border: none; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .parskip {
+    border: none;
+    border-spacing: 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .prepage {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: left;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .proctitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .proctitlefixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooter {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooteremphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooteremphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooterempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooterfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooterstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowfooterstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheader {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheaderemphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheaderemphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheaderempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheaderfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheaderstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .rowheaderstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter10, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter2, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter3, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter4, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter5, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter6, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter7, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter8, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemfooter9 {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle10, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle2, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle3, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle4, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle5, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle6, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle7, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle8, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systemtitle9 {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > colgroup > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > colgroup, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > * > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer > tfoot { border: none; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .systitleandfootercontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .table > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .table > colgroup > col {
+    border-left: 1px solid #c1c1c1;
+    border-right: 0 solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .table > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .table > * > tr {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 0 solid #c1c1c1;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .table { border: hidden; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .table {
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 1px 0 0 1px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > colgroup > col, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > colgroup, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > * > tr, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > thead, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > tbody, .ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer > tfoot { border: none; }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titleandnotecontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .titlesandfooters {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .usertext {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 a:visited { color: #800080 }
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .warnbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .warncontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5 .warncontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+/*]]>*/
+</style>
+</head>
+<body class="body">
+<div id="div_99a85488-ddd5-4d5f-80c6-30bcd3ca2cd5" class="c body">
+<h1 class="body toc">Results: RegressionForFinalProjectNFL.sas</h1>
+<section data-name="Print" data-sec-type="proc">
+<h1 class="contentprocname toc">The Print Procedure</h1>
+<article id="IDX" aria-label="Data Set WORK.NFLSTATS">
+<h1 class="contentitem toc">Data Set WORK.NFLSTATS</h1>
+<table class="table" style="border-spacing: 0" aria-label="Data Set WORK.NFLSTATS">
+<caption aria-label="Data Set WORK.NFLSTATS"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="r header" scope="col">Obs</th>
+<th class="r header" scope="col">year</th>
+<th class="header" scope="col">team</th>
+<th class="header" scope="col">franchise</th>
+<th class="r header" scope="col">win_loss_perc</th>
+<th class="r header" scope="col">made_playoffs</th>
+<th class="header" scope="col">market_tier</th>
+<th class="r header" scope="col">dma_rank</th>
+<th class="r header" scope="col">log_pop</th>
+<th class="r header" scope="col">pop_per_team_2025</th>
+<th class="r header" scope="col">draft_capital_3yr</th>
+<th class="r header" scope="col">prior_win_pct</th>
+<th class="r header" scope="col">rel_payroll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="r data">2011</td>
+<td class="data">Arizona Cardinals</td>
+<td class="data">ARZ</td>
+<td class="r data">0.5</td>
+<td class="r data">0</td>
+<td class="data">Mid</td>
+<td class="r data">12</td>
+<td class="r data">15.469718756</td>
+<td class="r data">5228938</td>
+<td class="r data">2300</td>
+<td class="r data">0.3125</td>
+<td class="r data">1.0564</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="r data">2011</td>
+<td class="data">Atlanta Falcons</td>
+<td class="data">ATL</td>
+<td class="r data">0.625</td>
+<td class="r data">1</td>
+<td class="data">High</td>
+<td class="r data">7</td>
+<td class="r data">15.68456774</td>
+<td class="r data">6482182</td>
+<td class="r data">4615</td>
+<td class="r data">0.8125</td>
+<td class="r data">1.0972</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">3</th>
+<td class="r data">2011</td>
+<td class="data">Baltimore Ravens</td>
+<td class="data">BAL</td>
+<td class="r data">0.75</td>
+<td class="r data">1</td>
+<td class="data">Mid</td>
+<td class="r data">29</td>
+<td class="r data">14.865556008</td>
+<td class="r data">2857781</td>
+<td class="r data">1660</td>
+<td class="r data">0.75</td>
+<td class="r data">1.0472</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">4</th>
+<td class="r data">2011</td>
+<td class="data">Buffalo Bills</td>
+<td class="data">BUF</td>
+<td class="r data">0.375</td>
+<td class="r data">0</td>
+<td class="data">Low</td>
+<td class="r data">55</td>
+<td class="r data">13.96017611</td>
+<td class="r data">1155653</td>
+<td class="r data">4510</td>
+<td class="r data">0.25</td>
+<td class="r data">0.952</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">5</th>
+<td class="r data">2011</td>
+<td class="data">Carolina Panthers</td>
+<td class="data">CAR</td>
+<td class="r data">0.375</td>
+<td class="r data">0</td>
+<td class="data">Mid</td>
+<td class="r data">21</td>
+<td class="r data">14.893522101</td>
+<td class="r data">2938830</td>
+<td class="r data">2025</td>
+<td class="r data">0.125</td>
+<td class="r data">1.0557</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">6</th>
+<td class="r data">2011</td>
+<td class="data">Chicago Bears</td>
+<td class="data">CHI</td>
+<td class="r data">0.5</td>
+<td class="r data">0</td>
+<td class="data">High</td>
+<td class="r data">3</td>
+<td class="r data">16.059843781</td>
+<td class="r data">9434123</td>
+<td class="r data">1100</td>
+<td class="r data">0.6875</td>
+<td class="r data">0.9405</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">7</th>
+<td class="r data">2011</td>
+<td class="data">Cincinnati Bengals</td>
+<td class="data">CIN</td>
+<td class="r data">0.5625</td>
+<td class="r data">1</td>
+<td class="data">Low</td>
+<td class="r data">37</td>
+<td class="r data">14.653994547</td>
+<td class="r data">2312858</td>
+<td class="r data">3750</td>
+<td class="r data">0.25</td>
+<td class="r data">0.9402</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">8</th>
+<td class="r data">2011</td>
+<td class="data">Cleveland Browns</td>
+<td class="data">CLV</td>
+<td class="r data">0.25</td>
+<td class="r data">0</td>
+<td class="data">Low</td>
+<td class="r data">19</td>
+<td class="r data">14.588288823</td>
+<td class="r data">2165775</td>
+<td class="r data">2300</td>
+<td class="r data">0.3125</td>
+<td class="r data">0.9165</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">9</th>
+<td class="r data">2011</td>
+<td class="data">Dallas Cowboys</td>
+<td class="data">DAL</td>
+<td class="r data">0.5</td>
+<td class="r data">0</td>
+<td class="data">High</td>
+<td class="r data">4</td>
+<td class="r data">15.952885692</td>
+<td class="r data">8477157</td>
+<td class="r data">2240</td>
+<td class="r data">0.375</td>
+<td class="r data">0.9309</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">10</th>
+<td class="r data">2011</td>
+<td class="data">Denver Broncos</td>
+<td class="data">DEN</td>
+<td class="r data">0.5</td>
+<td class="r data">1</td>
+<td class="data">Mid</td>
+<td class="r data">17</td>
+<td class="r data">14.944340655</td>
+<td class="r data">3092037</td>
+<td class="r data">4800</td>
+<td class="r data">0.25</td>
+<td class="r data">0.9513</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section data-name="Corr" data-sec-type="proc">
+<hr class="pagebreak"/>
+<div id="IDX1" class="proc_title_group">
+<p class="c proctitle">The CORR Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Corr Procedure</h1>
+<article aria-label="Variables Information">
+<h1 class="contentitem toc">Variables Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Variables Information">
+<caption aria-label="Variables Information"></caption>
+<colgroup><col/></colgroup><colgroup><col/></colgroup>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">5  Variables:</th>
+<td class="data">win_loss_perc     log_pop           draft_capital_3yr rel_payroll       prior_win_pct</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX2" aria-label="Simple Statistics">
+<h1 class="contentitem toc">Simple Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Simple Statistics">
+<caption aria-label="Simple Statistics"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Simple Statistics</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Variable</th>
+<th class="r b header" scope="col">N</th>
+<th class="r b header" scope="col">Mean</th>
+<th class="r b header" scope="col">Std Dev</th>
+<th class="r b header" scope="col">Sum</th>
+<th class="r b header" scope="col">Minimum</th>
+<th class="r b header" scope="col">Maximum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">win_loss_perc</th>
+<td class="r data">480</td>
+<td class="r data">0.50007</td>
+<td class="r data">0.19192</td>
+<td class="r data">240.03309</td>
+<td class="r data">0</td>
+<td class="r data">0.93750</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">log_pop</th>
+<td class="r data">480</td>
+<td class="r data">15.07146</td>
+<td class="r data">0.73861</td>
+<td class="r data">7234</td>
+<td class="r data">12.72711</td>
+<td class="r data">16.36842</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">draft_capital_3yr</th>
+<td class="r data">480</td>
+<td class="r data">3467</td>
+<td class="r data">1743</td>
+<td class="r data">1664385</td>
+<td class="r data">0</td>
+<td class="r data">10210</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">rel_payroll</th>
+<td class="r data">480</td>
+<td class="r data">1.00000</td>
+<td class="r data">0.04985</td>
+<td class="r data">480.00010</td>
+<td class="r data">0.76270</td>
+<td class="r data">1.17600</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">prior_win_pct</th>
+<td class="r data">480</td>
+<td class="r data">0.50007</td>
+<td class="r data">0.19083</td>
+<td class="r data">240.03309</td>
+<td class="r data">0</td>
+<td class="r data">0.93750</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX3" aria-label="Pearson Correlations">
+<h1 class="contentitem toc">Pearson Correlations</h1>
+<table class="table" style="border-spacing: 0" aria-label="Pearson Correlations">
+<caption aria-label="Pearson Correlations"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="6" scope="colgroup">Pearson Correlation Coefficients, N = 480<br/>Prob &gt; |r| under H0: Rho=0</th>
+</tr>
+<tr>
+<th class="c headerempty" scope="col">&#160;</th>
+<th class="r b header" scope="col">win_loss_perc</th>
+<th class="r b header" scope="col">log_pop</th>
+<th class="r b header" scope="col">draft_capital_3yr</th>
+<th class="r b header" scope="col">rel_payroll</th>
+<th class="r b header" scope="col">prior_win_pct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">win_loss_perc</th>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">1.00000</div>
+<div class="r">&#160;</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.13141</div>
+<div class="r">0.0039</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.09989</div>
+<div class="r">0.0286</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.17034</div>
+<div class="r">0.0002</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.35924</div>
+<div class="r">&lt;.0001</div>
+</div>
+</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">log_pop</th>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.13141</div>
+<div class="r">0.0039</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">1.00000</div>
+<div class="r">&#160;</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.06270</div>
+<div class="r">0.1703</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.02379</div>
+<div class="r">0.6031</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.12352</div>
+<div class="r">0.0067</div>
+</div>
+</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">draft_capital_3yr</th>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.09989</div>
+<div class="r">0.0286</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.06270</div>
+<div class="r">0.1703</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">1.00000</div>
+<div class="r">&#160;</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.05683</div>
+<div class="r">0.2139</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.18475</div>
+<div class="r">&lt;.0001</div>
+</div>
+</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">rel_payroll</th>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.17034</div>
+<div class="r">0.0002</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.02379</div>
+<div class="r">0.6031</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.05683</div>
+<div class="r">0.2139</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">1.00000</div>
+<div class="r">&#160;</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.02290</div>
+<div class="r">0.6168</div>
+</div>
+</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">prior_win_pct</th>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.35924</div>
+<div class="r">&lt;.0001</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.12352</div>
+<div class="r">0.0067</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r" style="white-space: nowrap">-0.18475</div>
+<div class="r">&lt;.0001</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">0.02290</div>
+<div class="r">0.6168</div>
+</div>
+</td>
+<td class="r data">
+<div class="stacked-cell">
+<div class="r">1.00000</div>
+<div class="r">&#160;</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section data-name="Surveyreg" data-sec-type="proc">
+<hr class="pagebreak"/>
+<div id="IDX4" class="proc_title_group">
+<p class="c proctitle">The SURVEYREG Procedure</p>
+<p class="c proctitle">&#160;</p>
+<p class="c proctitle">Regression Analysis for Dependent Variable win_loss_perc</p>
+</div>
+<h1 class="contentprocname toc">The Surveyreg Procedure</h1>
+<section>
+<h1 class="contentfolder toc">Dependent Variable win_loss_perc</h1>
+<article aria-label="Summary">
+<h1 class="contentitem toc">Summary</h1>
+<table class="table" style="border-spacing: 0" aria-label="Data Summary">
+<caption aria-label="Data Summary"></caption>
+<colgroup><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="2" scope="colgroup">Data Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Observations</th>
+<td class="r data">480</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Mean of win_loss_perc</th>
+<td class="r data">0.50007</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Sum of win_loss_perc</th>
+<td class="r data">240.03309</td>
+</tr>
+</tbody>
+</table>
+</article>
+<table id="IDX5" class="table" style="border-spacing: 0" aria-label="Design Summary">
+<caption aria-label="Design Summary"></caption>
+<colgroup><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="2" scope="colgroup">Design Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Clusters</th>
+<td class="r data">32</td>
+</tr>
+</tbody>
+</table>
+<table id="IDX6" class="table" style="border-spacing: 0" aria-label="Fit Statistics">
+<caption aria-label="Fit Statistics"></caption>
+<colgroup><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="2" scope="colgroup">Fit Statistics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">R-Square</th>
+<td class="r data">0.1655</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Root MSE</th>
+<td class="r data">0.1761</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Denominator DF</th>
+<td class="r data">31</td>
+</tr>
+</tbody>
+</table>
+<article id="IDX7" aria-label="Effects">
+<h1 class="contentitem toc">Effects</h1>
+<table class="table" style="border-spacing: 0" aria-label="Tests of Model Effects">
+<caption aria-label="Tests of Model Effects"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Tests of Model Effects</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Num DF</th>
+<th class="r b header" scope="col">F Value</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Model</th>
+<td class="r data">4</td>
+<td class="r data">21.37</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<td class="r data">1</td>
+<td class="r data">2608.97</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">log_pop</th>
+<td class="r data">1</td>
+<td class="r data">4.17</td>
+<td class="r data">0.0496</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">rel_payroll</th>
+<td class="r data">1</td>
+<td class="r data">18.15</td>
+<td class="r data">0.0002</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">draft_capital_3yr</th>
+<td class="r data">1</td>
+<td class="r data">0.81</td>
+<td class="r data">0.3751</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">prior_win_pct</th>
+<td class="r data">1</td>
+<td class="r data">56.93</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c note"><span class="c notebanner">Note:</span><span class="c notecontent">The denominator degrees of freedom for the F tests is 31.</span></p>
+</div>
+</article>
+<article id="IDX8" aria-label="Regression Coeff">
+<h1 class="contentitem toc">Regression Coeff</h1>
+<table class="table" style="border-spacing: 0" aria-label="Estimated Regression Coefficients">
+<caption aria-label="Estimated Regression Coefficients"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Estimated Regression Coefficients</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Parameter</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br/>Error</th>
+<th class="r b header" scope="col">t&#160;Value</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;|t|</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Confidence Interval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<td class="r data">0.5000689</td>
+<td class="r data">0.00979028</td>
+<td class="r data">51.08</td>
+<td class="r data">&lt;.0001</td>
+<td class="r data">0.4801015</td>
+<td class="r data">0.5200363</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">log_pop</th>
+<td class="r data" style="white-space: nowrap">-0.0175072</td>
+<td class="r data">0.00856965</td>
+<td class="r data" style="white-space: nowrap">-2.04</td>
+<td class="r data">0.0496</td>
+<td class="r data" style="white-space: nowrap">-0.0349851</td>
+<td class="r data" style="white-space: nowrap">-0.0000292</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">rel_payroll</th>
+<td class="r data">0.0320823</td>
+<td class="r data">0.00752968</td>
+<td class="r data">4.26</td>
+<td class="r data">0.0002</td>
+<td class="r data">0.0167254</td>
+<td class="r data">0.0474392</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">draft_capital_3yr</th>
+<td class="r data" style="white-space: nowrap">-0.0079666</td>
+<td class="r data">0.00885341</td>
+<td class="r data" style="white-space: nowrap">-0.90</td>
+<td class="r data">0.3751</td>
+<td class="r data" style="white-space: nowrap">-0.0260233</td>
+<td class="r data">0.0100901</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">prior_win_pct</th>
+<td class="r data">0.0645760</td>
+<td class="r data">0.00855836</td>
+<td class="r data">7.55</td>
+<td class="r data">&lt;.0001</td>
+<td class="r data">0.0471211</td>
+<td class="r data">0.0820309</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c note"><span class="c notebanner">Note:</span><span class="c notecontent">The degrees of freedom for the t tests is 31.</span></p>
+</div>
+</article>
+</section>
+</section>
+<section data-name="Surveylogistic" data-sec-type="proc">
+<hr class="pagebreak"/>
+<div id="IDX9" class="proc_title_group">
+<p class="c proctitle">The SURVEYLOGISTIC Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Surveylogistic Procedure</h1>
+<article aria-label="Model Information">
+<h1 class="contentitem toc">Model Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Model Information">
+<caption aria-label="Model Information"></caption>
+<colgroup><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="2" scope="colgroup">Model Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Data Set</th>
+<td class="data">WORK.NFLZ</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Response Variable</th>
+<td class="data">made_playoffs</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Response Levels</th>
+<td class="data">2</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Cluster Variable</th>
+<td class="data">franchise</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Clusters</th>
+<td class="data">32</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Model</th>
+<td class="data">Binary Logit</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Optimization Technique</th>
+<td class="data">Fisher&apos;s Scoring</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Variance Adjustment</th>
+<td class="data">Degrees of Freedom (DF)</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX10" aria-label="Variance Estimation">
+<h1 class="contentitem toc">Variance Estimation</h1>
+<table class="table" style="border-spacing: 0" aria-label="Variance Estimation">
+<caption aria-label="Variance Estimation"></caption>
+<colgroup><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="2" scope="colgroup">Variance Estimation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Method</th>
+<td class="r data">Taylor Series</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Variance Adjustment</th>
+<td class="r data">Degrees of Freedom (DF)</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX11" aria-label="Observations Summary">
+<h1 class="contentitem toc">Observations Summary</h1>
+<table class="table" style="border-spacing: 0" aria-label="Observations Summary">
+<caption aria-label="Observations Summary"></caption>
+<colgroup><col/><col/></colgroup>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Read</th>
+<td class="r data">480</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Used</th>
+<td class="r data">480</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX12" aria-label="Response Profile">
+<h1 class="contentitem toc">Response Profile</h1>
+<table class="table" style="border-spacing: 0" aria-label="Response Profile">
+<caption aria-label="Response Profile"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br/>Value</th>
+<th class="b header" scope="col">made_playoffs</th>
+<th class="r b header" scope="col">Total<br/>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="data">0</td>
+<td class="r data">288</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="data">1</td>
+<td class="r data">192</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c proctitle">Probability modeled is made_playoffs=&apos;1&apos;.</p>
+</div>
+</article>
+<article id="IDX13" aria-label="Convergence Status">
+<h1 class="contentitem toc">Convergence Status</h1>
+<table class="table" style="border-spacing: 0" aria-label="Convergence Status">
+<caption aria-label="Convergence Status"></caption>
+<colgroup><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" scope="col">Model Convergence Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="c data">Convergence criterion (GCONV=1E-8) satisfied.</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX14" aria-label="Fit Statistics">
+<h1 class="contentitem toc">Fit Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Fit Statistics">
+<caption aria-label="Fit Statistics"></caption>
+<colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Fit Statistics</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Criterion</th>
+<th class="r b header" scope="col">Intercept Only</th>
+<th class="r b header" scope="col">Intercept and Covariates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">AIC</th>
+<td class="r data">648.091</td>
+<td class="r data">614.092</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">SC</th>
+<td class="r data">652.265</td>
+<td class="r data">634.960</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">-2 Log L</th>
+<td class="r data">646.091</td>
+<td class="r data">604.092</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX15" aria-label="Global Tests">
+<h1 class="contentitem toc">Global Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Global Tests">
+<caption aria-label="Global Tests"></caption>
+<colgroup><col/><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Testing Global Null Hypothesis: BETA=0</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Test</th>
+<th class="r b header" scope="col">F Value</th>
+<th class="r b header" scope="col">Num DF</th>
+<th class="r b header" scope="col">Den DF</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;F</th>
+</tr>
+</thead>
+<tfoot>
+<tr>
+<th class="c b footer" colspan="5">NOTE: Second-order Rao-Scott design correction 0.1839 applied to the Likelihood Ratio test.</th>
+</tr>
+</tfoot>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Likelihood Ratio</th>
+<td class="r data">7.88</td>
+<td class="r data">3.3785</td>
+<td class="r data">104.73</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Score</th>
+<td class="r data">5.90</td>
+<td class="r data">4</td>
+<td class="r data">28</td>
+<td class="r data">0.0014</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Wald</th>
+<td class="r data">5.53</td>
+<td class="r data">4</td>
+<td class="r data">28</td>
+<td class="r data">0.0021</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX16" aria-label="Parameter Estimates">
+<h1 class="contentitem toc">Parameter Estimates</h1>
+<table class="table" style="border-spacing: 0" aria-label="Parameter Estimates">
+<caption aria-label="Parameter Estimates"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Parameter</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br/>Error</th>
+<th class="r b header" scope="col">t&#160;Value</th>
+<th class="r b header" scope="col">Pr&#160;&gt;&#160;|t|</th>
+</tr>
+</thead>
+<tfoot>
+<tr>
+<th class="c b footer" colspan="5">NOTE: The degrees of freedom for the t tests is 31.</th>
+</tr>
+</tfoot>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<td class="r data" style="white-space: nowrap">-0.4431</td>
+<td class="r data">0.1150</td>
+<td class="r data" style="white-space: nowrap">-3.85</td>
+<td class="r data">0.0005</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">log_pop</th>
+<td class="r data" style="white-space: nowrap">-0.2222</td>
+<td class="r data">0.1221</td>
+<td class="r data" style="white-space: nowrap">-1.82</td>
+<td class="r data">0.0786</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">rel_payroll</th>
+<td class="r data">0.2334</td>
+<td class="r data">0.1011</td>
+<td class="r data">2.31</td>
+<td class="r data">0.0278</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">draft_capital_3yr</th>
+<td class="r data" style="white-space: nowrap">-0.0269</td>
+<td class="r data">0.1223</td>
+<td class="r data" style="white-space: nowrap">-0.22</td>
+<td class="r data">0.8276</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">prior_win_pct</th>
+<td class="r data">0.5163</td>
+<td class="r data">0.1165</td>
+<td class="r data">4.43</td>
+<td class="r data">0.0001</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX17" aria-label="Odds Ratios">
+<h1 class="contentitem toc">Odds Ratios</h1>
+<table class="table" style="border-spacing: 0" aria-label="Odds Ratios">
+<caption aria-label="Odds Ratios"></caption>
+<colgroup><col/></colgroup><colgroup><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Confidence Limits</th>
+</tr>
+</thead>
+<tfoot>
+<tr>
+<th class="c b footer" colspan="4">NOTE: The degrees of freedom in computing the confidence limits is 31.</th>
+</tr>
+</tfoot>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">log_pop</th>
+<td class="r data">0.801</td>
+<td class="r data">0.624</td>
+<td class="r data">1.027</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">rel_payroll</th>
+<td class="r data">1.263</td>
+<td class="r data">1.028</td>
+<td class="r data">1.552</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">draft_capital_3yr</th>
+<td class="r data">0.973</td>
+<td class="r data">0.759</td>
+<td class="r data">1.249</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">prior_win_pct</th>
+<td class="r data">1.676</td>
+<td class="r data">1.322</td>
+<td class="r data">2.125</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX18" aria-label="Association Statistics">
+<h1 class="contentitem toc">Association Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Association Statistics">
+<caption aria-label="Association Statistics"></caption>
+<colgroup><col/><col/><col/><col/></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Association of Predicted Probabilities and Observed Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Percent Concordant</th>
+<td class="r data">66.9</td>
+<th class="rowheader" scope="row">Somers&apos; D</th>
+<td class="r data">0.342</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Discordant</th>
+<td class="r data">32.7</td>
+<th class="rowheader" scope="row">Gamma</th>
+<td class="r data">0.343</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Tied</th>
+<td class="r data">0.3</td>
+<th class="rowheader" scope="row">Tau-a</th>
+<td class="r data">0.165</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Pairs</th>
+<td class="r data">55296</td>
+<th class="rowheader" scope="row">c</th>
+<td class="r data">0.671</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+</div>
+</body>
+</html>

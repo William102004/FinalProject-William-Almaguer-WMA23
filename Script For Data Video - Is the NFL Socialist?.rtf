@@ -1,0 +1,49 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red255\green255\blue255;}
+{\*\expandedcolortbl;;\cssrgb\c0\c1\c1;\cssrgb\c100000\c100000\c99956;}
+\margl1440\margr1440\vieww18660\viewh14920\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \
+Introduction\
+	The United States is the beating heart of Capitalism: The biggest corporations in the biggest cities always seem to win, with the top 0.1% owning 14% of the Household wealth in the Country. Yet in our biggest,most popular sports league a team with a market population of around 337,000 seems to excel time and time again. Is the NFL secretly socialist and does it work to create league parity?\
+\
+Breakdown of NFL Rules\
+	For the purposes of this video, we are going to look at three rules the NFL implements that would seem radical in any other scenario. These are equal TV Revenue Sharing, a spending limit known as a Salary Cap, and The Draft where the worst teams get to pick first. All of this is done with the purpose of implementing league wide parity where any team in any market can possibly win a Super Bowl.\
+ \
+BreakDown Dataset\
+	To break this down I compiled a dataset for every team season from 2003 to 2025 comprised of records, playoff results, payroll, first-round draft picks, and market size. All of this done to answer the question of whether Big Spenders and Big markets win more in the NFL?\
+	\
+Market Size Banner\
+\
+	Pie-Glyph ScatterPlot\
+		First off we start  off with this pie-glyph scatter plot, each circle is a franchise and the pie within showcases seasonal outcomes over our 23 season span. Moving to the right increases Team Population and Moving up means a higher average win%. If Money and Market Size ruled we would see a mass of teams in the top right and bottom left, but as we can see there is quite a even distribution with a large amount of big market teams concentrated in the bottom right quartile, and  a fair bit of teams with below average population and above average  win% like the aforementioned packers, the steelers and Chiefs among others. 	\
+	Seasonal Outcomes Chart\
+		When taking a closer look at seasonal outcomes we can see quite an even spread, with lower and mid tier franchises averaging more playoff appearances, wins, and super bowls compared to high tier franchises. (Label markets tiered split by three in populations size) \
+	\
+	Playoff-Wins bar chart\
+		The same can be said of playoff wins with Low and Mid markets populating the upper half of playoff wins, and even a Large market like Miami with 0 playoff wins in this time span\
+\
+Spending\
+	\
+	Payroll Scatter Plot\
+		Spending shows us a similar story, when looking at this graph centered on League average payroll , teams above 1 spend more than average while teams below 1 spend less than average. While the trend shows a positive slope, so teams that spend more do in fact win slightly more, the salary cap limits how much they can spend  with San Francisco being the furthest to the right only spending 1.7% more than the average payroll, and overall we can see quite an even speed of franchises below and above the average payroll also above the average Win/Loss. While Spending can help, it does not guarantee success as seen by these bunch of teams in the bottom right quarter.\
+\
+Draft Capital\
+	\
+	Draft-Capital Scatter Plot\
+		\cf2 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 The draft is meant to give bad teams a boost in talent, but its impact is hard to measure, how long does it take for a pick to pay off? To quantify it, I gave each first-round pick a value from the Jimmy Johnson draft value chart and added up each team\'92s picks from the previous three drafts. As we can see, teams with more draft capital don\'92t win more. That\'92s partly by design, since bad teams pick first, and three years may be too soon for those picks to pay off.\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 \
+\
+Bringing it all in\
+	\
+	Finally to I put all of this data into Multi-linear and logistic regression models to get numerical results, to get tangible statistical data\
+	\
+	Coefficient Plot\
+		As shown by this coefficient plot, success from the previous season is what matters the most. Payroll adds slightly to winning , with an increase of about 3 points of win percentage for a typical increase in spending, and Market Size in fact is associated with a drop in winning percentage as indicated by the negative slope. Draft Capital  shows no clear association with win%. Together these predictors only explain around 16% of the variability in winning percentage. Showcasing the effectiveness of the leagues rules by limiting the impact of Spending and Market Size on results\
+\
+Conclusion\
+	Summary ,with findings in bullets\
+		So , is the NFL Socialist? I\'92d say so. It shares its tv revenue equally, caps spending, and gives the worst teams a chance of improvement with the draft.  Do the results show that the NFL\'92s parity rules work? \'85.. Yes . They show that the rules largely work and keep teams with Spending potential and Overwhelming Market Size from dominating. Big Markets in fact do not dominate and spending only gives teams a slight advantage, while Draft Capital shows no measurable effect within a 3-year timeframe. \
+}
